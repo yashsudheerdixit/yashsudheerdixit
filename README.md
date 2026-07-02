@@ -1,4 +1,4 @@
-# Hi there, I'm [Your Name] 👋
+# Hi there, I'm [Yash Dixit] 👋
 
 A passionate software developer turning ideas into reality. 
 
