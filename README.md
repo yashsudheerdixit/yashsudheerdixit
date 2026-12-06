@@ -1,6 +1,6 @@
 # Hi, I'm Yash Sudheer Dixit 👋
 
-### AI & Full-Stack Engineer — Building Production LLM Systems, Async Python Microservices & Modern Web Apps
+### AI, Data & Full-Stack Engineer — Building Medallion Lakehouse Pipelines, SQL Warehouses, Production LLM Systems & Modern Web Apps
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-yashsudheerdixit-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yashsudheerdixit)
 [![Email](https://img.shields.io/badge/Email-yashsudhirdixit16%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:yashsudhirdixit16@gmail.com)
@@ -14,8 +14,8 @@
 - 🎓 **B.Tech in CSE (Artificial Intelligence)** graduate — *G.H. Raisoni College of Engineering, Nagpur (June 2026)*
 - 💼 **Ex-Software Development & Systems Intern** at **SS Infotech Pvt. Ltd.** *(Dec 2025 – May 2026)* — engineered production RESTful APIs, full-stack features (Node.js, Express, MongoDB, React), and backend integration tests
 - 📄 **Published AI Researcher (ICCCNet 2026, Elsevier SSRN)** — co-authored *"Brain Box": An AI-Based Exam Management System* ([ORCID](https://orcid.org/0009-0007-2783-0337))
-- ⚡ **Focus Areas:** Production LLM pipelines, Retrieval-Augmented Generation (RAG), asynchronous FastAPI microservices, Next.js / TypeScript web apps, and containerized Docker/K3s infrastructure
-- 📫 **Open to full-time AI Engineer & Full-Stack AI Engineer roles** — reach out at **[yashsudhirdixit16@gmail.com](mailto:yashsudhirdixit16@gmail.com)**
+- ⚡ **Focus Areas:** PySpark & SQL Medallion Lakehouse pipelines, SCD Type 2 Data Warehousing, automated Data Quality monitoring, Production LLM/RAG systems, asynchronous FastAPI microservices, and Next.js / TypeScript web apps
+- 📫 **Open to full-time Data Engineer, AI Engineer & Full-Stack Engineer roles** — reach out at **[yashsudhirdixit16@gmail.com](mailto:yashsudhirdixit16@gmail.com)**
 
 ---
 
@@ -23,6 +23,8 @@
 
 | Project | Description | Tech Stack | Links |
 | :--- | :--- | :--- | :--- |
+| **[Medallion Lakehouse ETL](https://github.com/yashsudheerdixit/medallion-lakehouse-etl)** | Idempotent Bronze → Silver → Gold PySpark & Spark SQL pipeline with schema-drift resilience, `ROW_NUMBER()` deduplication, Quarantine routing (`error_reason`), SCD Type 2 `dim_customers`, and pluggable local / Azure ADLS Gen2 (`abfss://`) config | `Python` `PySpark` `Spark SQL` `Parquet/Delta` `Pytest` `GitHub Actions` | [Code](https://github.com/yashsudheerdixit/medallion-lakehouse-etl) · [Live Dashboard](https://yashsudheerdixit.github.io/medallion-lakehouse-etl/) |
+| **[SQL Warehouse & DQ Monitor](https://github.com/yashsudheerdixit/sql-warehouse-dq-monitor)** | Modular Pure SQL & DuckDB/PostgreSQL warehouse with incremental batch loading, SCD Type 2 history, `ON CONFLICT` upserts, window-function marts, and YAML-driven SQL Data Quality incident reporting | `SQL` `DuckDB` `PostgreSQL` `Python` `Docker` `Pytest` | [Code](https://github.com/yashsudheerdixit/sql-warehouse-dq-monitor) · [Live Dashboard](https://yashsudheerdixit.github.io/sql-warehouse-dq-monitor/) |
 | **[NightReel](https://github.com/yashsudheerdixit/nightreel)** | AI release landing page & promo-kit studio for independent musicians and filmmakers with interactive 3D visuals, rollout checklists, and standalone HTML export | `Next.js 15` `React 19` `TypeScript` `Three.js` `Gemini & Groq API` | [Code](https://github.com/yashsudheerdixit/nightreel) · [Live Demo](https://nightreel.onrender.com) |
 | **[SignalScout](https://github.com/yashsudheerdixit/ai-prospect-discovery)** | Asynchronous multi-platform prospect discovery API & UI with natural-language intent parsing, cross-platform deduplication, and E.164/email validation | `Python` `FastAPI` `AsyncIO` `Pydantic` `Gemini` `Docker` | [Code](https://github.com/yashsudheerdixit/ai-prospect-discovery) · [Live App](https://ai-prospect-discovery-e7xj.onrender.com) |
 | **[AI Quiz Generator](https://github.com/yashsudheerdixit/ai-quiz-app)** | Interactive PDF-to-MCQ assessment generator with configurable difficulty, structured JSON outputs, and automated scoring | `Python` `Streamlit` `Gemini API` `PyPDF2` | [Code](https://github.com/yashsudheerdixit/ai-quiz-app) |
@@ -32,8 +34,11 @@
 
 ### 🛠️ Tech Stack
 
-**AI, LLMs & Data**  
+**Data Engineering, AI & LLMs**  
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Apache Spark](https://img.shields.io/badge/PySpark-E25A1C?style=flat-square&logo=apachespark&logoColor=white)
+![DuckDB](https://img.shields.io/badge/DuckDB-FFF000?style=flat-square&logo=duckdb&logoColor=black)
+![Apache Parquet](https://img.shields.io/badge/Parquet-50ABF1?style=flat-square&logo=apacheparquet&logoColor=white)
 ![Google Gemini](https://img.shields.io/badge/Google_Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
 ![OpenAI](https://img.shields.io/badge/OpenAI_API-412991?style=flat-square&logo=openai&logoColor=white)
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
