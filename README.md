@@ -1,5 +1,7 @@
 # Hi, I'm Yash Sudheer Dixit 👋
 
+Portfolio: [yashsudheerdixit.github.io](https://yashsudheerdixit.github.io) · LinkedIn: [yashsudheerdixit](https://www.linkedin.com/in/yashsudheerdixit/)
+
 ### Software, Applied AI & Systems/Networking Engineer — C++20 Data Planes, L3/L4 Linux Networking, K3s Observability, Full-Stack & Production LLM/Data Systems
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-yashsudheerdixit-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yashsudheerdixit)
